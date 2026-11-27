@@ -54,3 +54,6 @@ coverage.xml
 ddt4all-*.AppImage
 /.fast-agent/
 /.devin/
+
+# ddt4all-mcp : sauvegardes et journal des écritures
+mcp_backups/

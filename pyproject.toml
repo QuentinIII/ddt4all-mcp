@@ -50,6 +50,11 @@ network = [
     "websockets>=10.0,<12.0.0",
 ]
 
+mcp = [
+    # Serveur MCP (Claude) — voir README_MCP.md
+    "mcp>=1.2; python_version >= '3.10'",
+]
+
 bluetooth = [
     # Linux / Windows
     "pybluez-updated>=0.31; sys_platform != 'darwin'",
@@ -60,6 +65,7 @@ bluetooth = [
 
 [project.scripts]
 ddt4all = "ddt4all.main:main"
+ddt4all-mcp = "ddt4all_mcp.server:main"
 
 [tool.coverage.report]
 show_missing = true
